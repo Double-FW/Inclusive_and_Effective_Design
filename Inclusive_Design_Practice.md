@@ -1,5 +1,7 @@
 # Inclusive Design for Practitioners – Roles, Methods, and Applied Frameworks   
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-02](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/good-design/indifference-and-design-responsibility.md), [DT-03](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/human-reality/needs-preferences-and-context.md), [DT-07](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/design-practice/from-intent-to-design.md), [DT-10](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md), [DT-11](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/content-and-information/meaning-structure-and-reading.md), [DT-13](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/product-and-service/capability-and-whole-experience.md), [DT-14](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/synchronistic-design/aligning-promise-intention-and-experience.md), [DT-25](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/organisational-adapters/design-governance-and-capability.md), [DT-27](https://github.com/Double-FW/Design_Thinking/blob/main/playbooks/design-execution/design-brief-and-review.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ---
 
 ## Embedding Inclusion into Brand Values and Design Principles
@@ -67,7 +69,7 @@ Explain the emotional dimension of accessibility and inclusion in content.
 
 ### Explanation  
 
-Accessibility is not solely about usability or compliance; it is fundamentally emotional. Inclusive content reduces anxiety, cognitive load, and feelings of exclusion, while increasing confidence, trust, and a sense of belonging.
+Accessibility is not solely about usability or compliance; emotional, functional and technical qualities should be designed together and evaluated with appropriate evidence. Inclusive content reduces anxiety, cognitive load, and feelings of exclusion, while increasing confidence, trust, and a sense of belonging.
 
 To design for emotional accessibility, practitioners should:
 - Use clear and respectful language that avoids ambiguity or unnecessary complexity  
@@ -192,6 +194,8 @@ Inclusive communication reduces misinterpretation, increases engagement, and bui
 ---
 
 ## Business Value of Inclusive Design
+
+These business benefits are plausible opportunities to investigate with actual evidence, not guaranteed outcomes. Distinguish reported brand emotion, functional behaviour, technical evidence and business measures.
 
 ### Instruction  
 Explain how inclusive design creates market and efficiency opportunities.

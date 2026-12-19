@@ -1,5 +1,7 @@
 # Brand experience and emotional outcome lenses for inclusive design
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-04](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md), [DT-10](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## Purpose and status
 
 This document offers a Double-FW research lens for examining whether a service experience supports the expectations expressed by a brand. It complements accessibility standards and inclusive-outcome evaluation. It does not rename or replace the WCAG POUR principles, add a fifth WCAG principle, establish a legal duty, or guarantee what a person will feel.
@@ -16,7 +18,7 @@ The five labels below are questions for research and design review. They are not
 | Feeling Safe | Robust access and reliable interaction across supported technologies and changing circumstances | Does the service behave reliably in the tested scope? What evidence supports security, privacy and trust separately? |
 | Feeling Valued | Respect, dignity and intentional consideration in the service experience | Do participants report respect, choice and meaningful consideration? Are there differences in access, effort or service quality between groups? |
 
-Feeling Valued is an experience lens associated with satisfaction and dignity; it is not an additional WCAG principle. Keep the standards' defined principles and success criteria intact.
+Feeling Valued is the emotional lens associated with Double FW’s proposed Satisfactory principle in POURS and dignity; it is not an additional WCAG principle. Keep the standards' defined principles and success criteria intact.
 
 ## Applying the lenses
 

@@ -27,6 +27,8 @@ ai_ingestion_guidance:
 
 # Inclusive Digital Service Outcome Dataset
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-20](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/outcome-framework/service-outcomes.md), [DT-21](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/measurement/meaningful-measurement.md), [DT-22](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/evidence-and-claims/assessment-and-evidence.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## Purpose
 
 This dataset defines the outcomes an inclusive digital service should seek to deliver and the evidence that can be used to evaluate them. It extends beyond technical accessibility to include whether people can complete their goals with reasonable effort, autonomy, privacy, dignity, equivalent service quality, confidence, satisfaction, and—where it is part of the service purpose—enjoyment.
@@ -608,6 +610,8 @@ Synthetic personas, simulations, automated agents, disability emulation, and AI-
 - prioritise where real evaluation may be most valuable.
 
 They cannot establish lived experience, prevalence, satisfaction, dignity, autonomy, or actual compatibility with a person's technology and strategy. Label generated evidence as synthetic, preserve its source and assumptions, and prevent it from being merged with participant evidence.
+
+A data-driven collective persona may express existing quantitative and qualitative research within its measured scope. Use relevant functional performance criteria in EAA Annex I, Section VII, as research coverage and segmentation lenses, not legal findings or diagnostic labels. Consider navigation, task completion and time, content consumption or engagement, expected UX behaviour, preference support and specific satisfaction measures. Establish adequate population and subgroup coverage, sample selection, denominators, overlapping or missing groups and uncertainty; statistical significance alone is not representativeness. Use privacy-preserving, consent-appropriate data, and retain negative or missing results. Its generated responses do not constitute new participant evidence or validate an untested design.
 
 ## Outcome finding template
 
