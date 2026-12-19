@@ -1,5 +1,15 @@
 # Inclusive and Effective Design
 
+## Relationship with Design Thinking
+
+[Design Thinking](https://github.com/Double-FW/Design_Thinking) brings together the design knowledge from this and four related Double FW repositories. Its [nineteen editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) set the agreed direction; its consolidated guidance remains draft for review until explicitly approved. This repository retains its standalone role and existing publication routes. Once the relevant consolidated guidance is approved, prefer it for current general design decisions; retain this repository for its original sources and specialist context. Preserve version-pinned provenance and do not count duplicated material as independent evidence.
+
+Related consolidated guides (review only):
+
+- [IDSO outcomes](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/outcome-framework/service-outcomes.md)
+- [Brand values and experience](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md)
+- [Research and collective personas](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/research-and-co-design/research-planning-and-participation.md)
+
 This repository provides inclusive-design guidance, an outcome-evaluation framework, and links to specialist Double-FW repositories. It serves people and AI agents working on user experience, communication, customer experience and digital services.
 
 ## Start here

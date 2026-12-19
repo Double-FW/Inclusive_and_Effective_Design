@@ -1,6 +1,10 @@
 # Foundations of Typographic Inclusion
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-10](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md), [DT-11](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/content-and-information/meaning-structure-and-reading.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## Typography as an Accessibility Layer
+
+The default settings below are context-sensitive starting points, not universal thresholds or a guarantee of legibility, comprehension or brand response. Evaluate the language, script, typeface, setting, task and actual reader preferences; use the independent [Typography for UX and Brand Systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems) guidance. Claims about engagement, trust, loyalty and effort are intended benefits to investigate, not established outcomes for every reader.
 
 Typography is not merely aesthetic decoration; it is a core functional
 interface through which people perceive, interpret, and act on

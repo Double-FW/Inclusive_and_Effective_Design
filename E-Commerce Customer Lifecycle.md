@@ -1,4 +1,6 @@
 # Accessibility Across the E-Commerce Customer Lifecycle  
+
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-10](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md), [DT-14](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/synchronistic-design/aligning-promise-intention-and-experience.md), [DT-17](https://github.com/Double-FW/Design_Thinking/blob/main/applications/customer-and-commercial-experience/whole-relationship.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
 ## Designing Inclusive Customer Experiences from First Awareness to Long-Term Loyalty
 
 ---
@@ -27,6 +29,8 @@ This document is intended for use by:
 ---
 
 # Why This Matters (Business Context)
+
+The business effects discussed here identify risks and potential opportunities for research, not measured or guaranteed causal outcomes. Research emotional resonance with the brand’s actual values across touchpoints (for example trust, value, quality, respect or confidence). Compare relevant functional-needs groups where data coverage and privacy permit; keep functional, technical and reported emotional evidence distinct, and do not hide negative or missing subgroup experiences in averages. The nine phases below describe the original article; for the fuller C00–C10 customer lifecycle and current application, consult [the owning customer lifecycle map](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow).
 
 Organisations that fail to embed accessibility across the customer lifecycle unintentionally create exclusion, abandonment, mistrust, and operational inefficiency.
 
